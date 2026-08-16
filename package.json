@@ -1,0 +1,22 @@
+{
+  "name": "portfolio-scroll-animation",
+  "version": "1.0.0",
+  "description": "Smooth canvas-based scroll frame animation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "canvas",
+    "scroll-animation",
+    "smooth-scroll"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "pngjs": "^7.0.0"
+  },
+  "dependencies": {
+    "jpeg-js": "^0.4.4"
+  }
+}

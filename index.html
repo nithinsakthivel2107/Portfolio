@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NITHIN — Aspiring Software Engineer</title>
+  <meta name="description" content="Portfolio of Nithin, an engineering undergraduate specializing in software development, secure system design, and ethical hacking.">
+  
+  <!-- Google Fonts: Bebas Neue & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&display=swap" rel="stylesheet">
+  
+  <!-- Lenis for smooth momentum scrolling -->
+  <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Fixed Background Interactive Canvas Scroll Animation (120 FPS Flawless) -->
+  <canvas id="animation-canvas"></canvas>
+
+  <!-- Minimalist Loading Screen -->
+  <div id="loader" class="loader">
+    <div class="loader-spinner"></div>
+    <div id="loader-progress" class="loader-progress">0%</div>
+  </div>
+
+  <!-- Main Scrollable Content Overlay -->
+  <div class="content-wrapper">
+    
+    <!-- Top Navigation (Transparent) -->
+    <header class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#hero" class="logo" data-tab="overview">
+          <span class="logo-text">NITHIN</span>
+        </a>
+        
+        <nav class="nav-links">
+          <button class="nav-tab-btn active" data-tab="overview">Home</button>
+          <button class="nav-tab-btn" data-tab="skills">Skills</button>
+          <button class="nav-tab-btn" data-tab="projects">Projects</button>
+          <a href="#profile-poster" class="nav-link">Poster</a>
+        </nav>
+
+        <a href="https://www.linkedin.com/in/nithin-sakthivel-980438381" target="_blank" rel="noopener noreferrer" class="btn-pill btn-white" title="Connect on LinkedIn">
+          <span>Get in touch</span>
+          <span class="btn-arrow-circle">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </span>
+        </a>
+      </div>
+    </header>
+
+    <!-- SECTION 1: HERO & INTERACTIVE FEATURES SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="hero-container">
+        
+        <!-- Main Hero Grid -->
+        <div class="hero-main-grid">
+          
+          <!-- Left: Hook & Title -->
+          <div class="hero-left">
+            <div class="hero-badge">Hey, I'm an</div>
+            <h1 class="hero-title">
+              Aspiring<br>
+              Software Engineer
+            </h1>
+          </div>
+
+          <!-- Right: About Me (The Hook) -->
+          <div class="hero-right">
+            <h2 class="hero-quote">Passionate about secure system design & ethical hacking.</h2>
+            <p class="hero-desc">
+              I am an engineering undergraduate specializing in software development with a strong foundation in C and Python. I am passionate about secure system design and am actively building my technical skills to pursue advanced studies and a career in ethical hacking.
+            </p>
+          </div>
+        </div>
+
+        <!-- Interactive Feature Switcher Bar -->
+        <div class="feature-switcher-wrap">
+          <div class="switcher-tabs">
+            <button class="switch-tab-pill active" data-tab="overview">
+              <span>// Overview</span>
+            </button>
+            <button class="switch-tab-pill" data-tab="skills">
+              <span>// Technical & Soft Skills</span>
+            </button>
+            <button class="switch-tab-pill" data-tab="projects">
+              <span>// Featured Projects</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- DYNAMIC FEATURE PANELS (SWITCH ONE BY ONE) -->
+        <div class="feature-panels-container">
+          
+          <!-- PANEL 1: OVERVIEW (4 Numbered Columns) -->
+          <div class="feature-panel active" id="panel-overview">
+            <div class="services-row">
+              <div class="service-item" data-action="go-skills">
+                <div class="item-header-row">
+                  <span class="service-num">// 01</span>
+                  <span class="view-pill">View Full →</span>
+                </div>
+                <span class="service-heading">Technical & Soft Skills</span>
+                <p class="service-detail"><strong>Languages:</strong> C, Python, Java<br><strong>Core:</strong> Data Structures, SQL, Power BI<br><strong>Tools:</strong> GitHub, Python IDLE, Netbeans</p>
+              </div>
+
+              <div class="service-item" data-action="go-projects">
+                <div class="item-header-row">
+                  <span class="service-num">// 02</span>
+                  <span class="view-pill">View Project →</span>
+                </div>
+                <span class="service-heading">Digital Crime Investigation</span>
+                <p class="service-detail">Turns crime evidences into interactive relational stories for decisions.<br><strong>Tech:</strong> React, HTML/CSS/JS, Copilot, XGBoost Model.</p>
+              </div>
+
+              <div class="service-item" data-action="go-projects">
+                <div class="item-header-row">
+                  <span class="service-num">// 03</span>
+                  <span class="view-pill">View Project →</span>
+                </div>
+                <span class="service-heading">Applied Cryptography</span>
+                <p class="service-detail">Security algorithms demonstrating encryption & decryption methods for ethical hacking.<br><strong>Tech:</strong> Python, C Programs.</p>
+              </div>
+
+              <div class="service-item">
+                <div class="item-header-row">
+                  <span class="service-num">// 04</span>
+                  <span class="view-pill">9.7021 CGPA</span>
+                </div>
+                <span class="service-heading">Academic Excellence</span>
+                <p class="service-detail"><strong>Stood College Topper</strong><br><strong>Coursework:</strong> BEEE, C, Python, Physics, Mathematics<br><strong>Trajectory:</strong> Aspiring to do master's in emerging technology.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- PANEL 2: DETAILED SKILLS PANEL -->
+          <div class="feature-panel" id="panel-skills">
+            <div class="skills-deep-grid">
+              
+              <!-- Column 1: Technical Stack -->
+              <div class="skill-category-card">
+                <div class="category-top">
+                  <span class="cat-tag">// Technical Expertise</span>
+                  <h3 class="cat-title">Technical Skills</h3>
+                </div>
+
+                <div class="skill-list-blocks">
+                  <div class="skill-block">
+                    <span class="skill-block-label">Languages</span>
+                    <div class="skill-chip-group">
+                      <span class="skill-chip chip-highlight">C Language</span>
+                      <span class="skill-chip chip-highlight">Python</span>
+                      <span class="skill-chip chip-highlight">Java</span>
+                    </div>
+                  </div>
+
+                  <div class="skill-block">
+                    <span class="skill-block-label">Core Concepts</span>
+                    <div class="skill-chip-group">
+                      <span class="skill-chip">Data Structures (Arrays, Structures, File I/O)</span>
+                      <span class="skill-chip">Databases (SQL)</span>
+                      <span class="skill-chip">Data Science (Power BI)</span>
+                    </div>
+                  </div>
+
+                  <div class="skill-block">
+                    <span class="skill-block-label">Tools & Version Control</span>
+                    <div class="skill-chip-group">
+                      <span class="skill-chip">GitHub</span>
+                      <span class="skill-chip">Python IDLE</span>
+                      <span class="skill-chip">Dev C++</span>
+                      <span class="skill-chip">Netbeans</span>
+                    </div>
+                  </div>
+
+                  <div class="skill-block">
+                    <span class="skill-block-label">Learning Platforms</span>
+                    <div class="skill-chip-group">
+                      <span class="skill-chip chip-badge">LinkedIn Learning</span>
+                      <span class="skill-chip chip-badge">Naukri (Coding Ninjas)</span>
+                      <span class="skill-chip chip-badge">HackerRank</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Column 2: Soft Skills & Languages Known -->
+              <div class="skill-category-card">
+                <div class="category-top">
+                  <span class="cat-tag">// Interpersonal & Cognitive</span>
+                  <h3 class="cat-title">Soft Skills & Communication</h3>
+                </div>
+
+                <div class="skill-list-blocks">
+                  <div class="skill-block">
+                    <span class="skill-block-label">Core Soft Skills</span>
+                    <div class="soft-skills-grid">
+                      <div class="soft-skill-item">
+                        <span class="soft-icon">✦</span>
+                        <span>Leadership</span>
+                      </div>
+                      <div class="soft-skill-item">
+                        <span class="soft-icon">✦</span>
+                        <span>Team Work</span>
+                      </div>
+                      <div class="soft-skill-item">
+                        <span class="soft-icon">✦</span>
+                        <span>Strategic Learning</span>
+                      </div>
+                      <div class="soft-skill-item">
+                        <span class="soft-icon">✦</span>
+                        <span>Logical & Critical Thinking</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="skill-block">
+                    <span class="skill-block-label">Languages Known</span>
+                    <div class="skill-chip-group">
+                      <span class="skill-chip chip-highlight">Tamil (Native)</span>
+                      <span class="skill-chip chip-highlight">English (Professional)</span>
+                    </div>
+                  </div>
+
+                  <div class="skill-block">
+                    <span class="skill-block-label">Academic Distinction</span>
+                    <div class="academic-quick-badge">
+                      <span class="gold-star">★</span>
+                      <span>CGPA: <strong>9.7021</strong> • Stood College Topper</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- PANEL 3: FEATURED PROJECTS PANEL -->
+          <div class="feature-panel" id="panel-projects">
+            <div class="projects-detailed-grid">
+              
+              <!-- Project 1 Card -->
+              <div class="project-showcase-box">
+                <div class="project-box-header">
+                  <div class="proj-tag-badge">// Project 01</div>
+                  <span class="proj-status-badge">AI Forensics & ML</span>
+                </div>
+                
+                <h3 class="proj-box-title">Digital Crime Investigation & Decision Platform</h3>
+                
+                <p class="proj-box-desc">
+                  This platform handles user's crime evidences and turns fragmented evidence into a comprehensive, structured story with interconnected links that assists investigators and analysts in making the right, high-confidence decisions.
+                </p>
+
+                <div class="proj-tech-specs">
+                  <span class="spec-label">Technical Stack & Details:</span>
+                  <div class="spec-pills-wrap">
+                    <span class="tech-spec-tag tag-primary">React</span>
+                    <span class="tech-spec-tag">HTML5</span>
+                    <span class="tech-spec-tag">CSS3</span>
+                    <span class="tech-spec-tag">JavaScript</span>
+                    <span class="tech-spec-tag tag-accent">GitHub Copilot Integration</span>
+                    <span class="tech-spec-tag tag-accent">XGBoost Mathematical Regression Model</span>
+                  </div>
+                  <div class="spec-note">* Uses XGBoost mathematical regression model for predictive case analysis.</div>
+                </div>
+              </div>
+
+              <!-- Project 2 Card -->
+              <div class="project-showcase-box">
+                <div class="project-box-header">
+                  <div class="proj-tag-badge">// Project 02</div>
+                  <span class="proj-status-badge">Cybersecurity & Core Systems</span>
+                </div>
+                
+                <h3 class="proj-box-title">Applied Cryptography & Security Models</h3>
+                
+                <p class="proj-box-desc">
+                  Practical implementations of foundational security algorithms. Python and C programs demonstrating core encryption and decryption methods, showcasing a solid foundational understanding of data security principles essential for ethical hacking.
+                </p>
+
+                <div class="proj-tech-specs">
+                  <span class="spec-label">Technical Stack & Details:</span>
+                  <div class="spec-pills-wrap">
+                    <span class="tech-spec-tag tag-primary">C Language</span>
+                    <span class="tech-spec-tag tag-primary">Python</span>
+                    <span class="tech-spec-tag">Symmetric & Asymmetric Encryption</span>
+                    <span class="tech-spec-tag">Decryption Algorithms</span>
+                    <span class="tech-spec-tag tag-accent">Data Security Principles</span>
+                    <span class="tech-spec-tag tag-accent">Ethical Hacking Foundation</span>
+                  </div>
+                  <div class="spec-note">* Core cryptographic primitives and secure key management models.</div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Core Competencies Bar -->
+        <div class="brands-section">
+          <div class="brands-container">
+            <span class="brands-label">Core Competencies:</span>
+            <div class="brands-list">
+              <div class="brand-item">
+                <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="9"></circle>
+                </svg>
+                <span>C & Python</span>
+              </div>
+              <div class="brand-item">
+                <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="6 3 18 3 12 12 18 21 6 21 12 12 6 3"></polygon>
+                </svg>
+                <span>Data Structures & SQL</span>
+              </div>
+              <div class="brand-item">
+                <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"></path>
+                </svg>
+                <span>Ethical Hacking</span>
+              </div>
+              <div class="brand-item">
+                <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="9" cy="12" r="7"></circle>
+                  <path d="M15 5a7 7 0 0 1 0 14z" fill="currentColor"></path>
+                </svg>
+                <span>Aspiring Master's in Emerging Technology</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 2: EDITORIAL MAGAZINE POSTER (FRAMED EXACTLY LIKE REFERENCE) -->
+    <section class="poster-section" id="profile-poster">
+      <div class="poster-frame-wrapper">
+        <div class="poster-frame-box">
+          
+          <!-- Top Row Header -->
+          <div class="poster-header-row">
+            <div class="poster-role-tag">SOFTWARE DEVELOPER & SECURITY</div>
+            <a href="mailto:nithinsakthivel2107@gmail.com?subject=Role%20%2F%20Collaboration%20Inquiry%20-%20Nithin%20Sakthivel&body=Hi%20Nithin,%0D%0A%0D%0AI%20am%20reaching%20out%20regarding%20roles%20and%20collaboration%20opportunities." class="poster-collab-link" title="Email: nithinsakthivel2107@gmail.com">
+              <span>AVAILABLE FOR ROLES & COLLABORATIONS</span>
+              <span class="poster-arrow">→</span>
+            </a>
+          </div>
+
+          <!-- Upper Area for 3D PORTFOLIO rendered on canvas behind the subject -->
+          <div class="poster-canvas-title-space"></div>
+
+          <!-- Lower Middle Content Grid -->
+          <div class="poster-content-grid">
+            
+            <!-- Left Side: HI, I'M NITHIN -->
+            <div class="poster-left-block">
+              <span class="poster-hi-text">HI, I'M</span>
+              <h2 class="poster-big-name">NITHIN</h2>
+              <div class="poster-job-title">ASPIRING SOFTWARE ENGINEER</div>
+              <p class="poster-bio-desc">
+                I build secure, high-performance software systems with strong foundations in C, Python, and applied cryptography. Focused on ethical hacking and scalable architecture.
+              </p>
+
+              <!-- Interactive Social & Connect Bar -->
+              <div class="poster-connect-bar">
+                <a href="https://www.linkedin.com/in/nithin-sakthivel-980438381" target="_blank" rel="noopener noreferrer" class="connect-btn connect-btn-linkedin" id="linkedin-connect-btn" title="Open Nithin's LinkedIn Profile">
+                  <svg class="connect-btn-icon" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                  </svg>
+                  <span class="connect-btn-text">LinkedIn Profile</span>
+                  <span class="connect-btn-arrow">↗</span>
+                </a>
+
+                <a href="mailto:nithinsakthivel2107@gmail.com?subject=Inquiry%20for%20Nithin%20Sakthivel&body=Hi%20Nithin,%0D%0A%0D%0A" class="connect-btn connect-btn-email" id="email-connect-btn" title="Send email to nithinsakthivel2107@gmail.com">
+                  <svg class="connect-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                  <span class="connect-btn-text">Email Me</span>
+                  <span class="connect-btn-arrow">↗</span>
+                </a>
+
+                <button class="connect-btn connect-btn-copy" id="copy-email-btn" title="Copy Email ID to clipboard" onclick="navigator.clipboard.writeText('nithinsakthivel2107@gmail.com').then(()=>{const t=document.getElementById('copy-label');t.textContent='Copied!';setTimeout(()=>t.textContent='Copy Email',2000)});">
+                  <svg class="connect-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <span class="connect-btn-text" id="copy-label">Copy Email</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Right Side: Seal & Meta Table -->
+            <div class="poster-right-block">
+              
+              <!-- Circular Monogram Seal -->
+              <div class="monogram-seal-container">
+                <div class="seal-spin-ring">
+                  <svg viewBox="0 0 100 100" class="seal-ring-svg">
+                    <path id="circlePath" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" fill="none" />
+                    <text>
+                      <textPath href="#circlePath" class="seal-svg-text">
+                        • SECURE SYSTEMS • ETHICAL HACKING •
+                      </textPath>
+                    </text>
+                  </svg>
+                </div>
+                <div class="seal-inner-monogram">N</div>
+              </div>
+
+              <!-- Metadata List (100% Transparent) -->
+              <div class="poster-meta-card">
+                <div class="meta-item-row">
+                  <span class="meta-title">BASED IN</span>
+                  <span class="meta-value">INDIA</span>
+                </div>
+                <div class="meta-item-row">
+                  <span class="meta-title">ACADEMICS</span>
+                  <span class="meta-value">CGPA 9.7021 (TOPPER)</span>
+                </div>
+                <div class="meta-item-row">
+                  <span class="meta-title">LANGUAGES</span>
+                  <span class="meta-value">C, PYTHON, JAVA</span>
+                </div>
+                <div class="meta-item-row">
+                  <span class="meta-title">SPECIALIZATION</span>
+                  <span class="meta-value">CODING & SECURITY</span>
+                </div>
+                <div class="meta-item-row">
+                  <span class="meta-title">STATUS</span>
+                  <span class="meta-value meta-status-active">
+                    <span class="status-pulse-dot"></span> OPEN FOR ROLES
+                  </span>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- Bottom Row Footer -->
+          <div class="poster-footer-row">
+            <div class="poster-footer-left">
+              <span>FEATURED PROJECTS & SYSTEMS</span>
+              <span class="footer-dot">•</span>
+              <a href="https://www.linkedin.com/in/nithin-sakthivel-980438381" target="_blank" rel="noopener noreferrer" class="footer-social-link">
+                <svg class="footer-inline-svg" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+                <span>LINKEDIN</span>
+              </a>
+              <span class="footer-dot">•</span>
+              <a href="mailto:nithinsakthivel2107@gmail.com" class="footer-social-link">
+                <svg class="footer-inline-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                <span>EMAIL</span>
+              </a>
+            </div>
+            <a href="#hero" class="poster-footer-right" data-tab="overview">
+              <span>VIEW ALL WORK / TOP ↑</span>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
