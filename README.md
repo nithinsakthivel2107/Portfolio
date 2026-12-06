@@ -10,7 +10,7 @@ I am passionate about technology, programming, AI-powered automation, and explor
 
 ## 🚀 Live Demo
 
-🔗 [View My Portfolio](YOUR_PORTFOLIO_URL)
+🔗 [View My Portfolio](https://nithinsakthivel.netlify.app/)
 
 ## ✨ Features
 
